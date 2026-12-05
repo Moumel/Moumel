@@ -4,28 +4,27 @@ Software developer with 2+ years of professional Flutter experience: cross-platf
 
 ## What I'm working on
 
-- Python test automation with pytest and GitHub Actions
-- C fundamentals: pointers, bit manipulation, modular code, debugging with gdb
-- STM32 firmware: GPIO, timers, UART, I²C, SPI (starting soon)
-- An automated hardware test rig with pyserial (planned)
+- STM32 firmware: GPIO, interrupts, timers, UART, I²C, SPI (next)
+- An automated hardware test rig with pytest and pyserial (planned)
 
 ## Projects
 
 **Testing and embedded**
 
+- **[sensor-sim](https://github.com/Moumel/sensor-sim)**: C11 sensor-data simulator with a ring buffer, bit-packed status flags, unit tests, and a GDB debugging exercise. Built with GNU Make.
 - **[log-analyzer](https://github.com/Moumel/log-analyzer)**: command-line log analyzer in Python with level filtering, JSON reports, pytest tests with coverage, and CI on GitHub Actions.
-- **In progress:** a sensor-data simulator in C, then an STM32 sensor node, then a pytest test rig that runs against the board.
+- **In progress:** an STM32 sensor node, then a pytest test rig that runs against the board.
 
 **Apps and games**
 
 - **[multi-vendor-ecommerce](https://github.com/Moumel/multi-vendor-ecommerce)**: cross-platform multi-vendor e-commerce platform with a serverless Firebase backend for scalable, real-time data.
 - **[QuickNewsApp](https://github.com/Moumel/QuickNewsApp)**: Flutter news app with clean architecture, BLoC state management, and API integration.
-- **[The-Hollow-Harvest](https://github.com/Moumel/The-Hollow-Harvest)**: 2D farming and survival game where players grow crops, manage resources, explore, and build their farm.
+- **[The-Hollow-Harvest](https://github.com/Moumel/The-Hollow-Harvest)**: 2D PC farming and survival game where players grow crops, manage resources, explore, and build their farm.
 
 ## Skills
 
 - **Testing and automation:** Python, pytest, GitHub Actions, Git, Linux
-- **Embedded (learning):** C, STM32, UART, I²C, SPI
+- **Embedded:** C, GDB, GNU Make; learning STM32, UART, I²C, SPI
 - **Mobile (2+ years):** Flutter, Dart, Firebase, REST APIs, BLoC, clean architecture, UI/UX
 
 ## Contact
