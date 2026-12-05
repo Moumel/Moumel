@@ -1,6 +1,6 @@
 # Hi, I'm Moamel
 
-Software developer with 2+ years of professional Flutter experience: cross-platform mobile apps, REST API integration, and state management. I'm now moving into **embedded systems and test automation**, building projects in Python and C and on STM32 hardware.
+Software developer with 2+ years of professional Flutter experience: cross-platform mobile apps, REST API integration, and state management. I'm now moving into embedded systems and test automation, building projects in Python and C and on STM32 hardware.
 
 ## What I'm working on
 
